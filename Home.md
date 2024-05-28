@@ -28,6 +28,7 @@ You can run it on Linux as well as on Windows using the command given below. Don
 The DockingAnalyzer directory contains two datasets:
 * large-dataset which contains more than 100 vina output files.
 * small-dataset which contains 4 vina output files.
+
 Both the sub-directories contain the output files as well including the receptor file.
 
 ***
