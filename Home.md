@@ -25,6 +25,11 @@ You can run it on Linux as well as on Windows using the command given below. Don
 
 <i>DockingAnalyzer.py</i> script allows you to to process a large number of docking output files, calculating the center of mass (COM) for each ligand pose and comparing it to the COM of a reference ligand to determine proximity. Ligands that are near the reference ligand's COM are flagged.
 
+The DockingAnalyzer directory contains two datasets:
+* large-dataset which contains more than 100 vina output files.
+* small-dataset which contains 4 vina output files.
+Both the sub-directories contain the output files as well including the receptor file.
+
 ***
 
 For more information on this script, please visit the following links:
