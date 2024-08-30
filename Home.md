@@ -45,7 +45,7 @@ For more information on this package, please visit the following links:
 
 * [https://bioinformaticsreview.com/20240110/vs_analysis-a-python-package-to-perform-post-virtual-screening-analysis/](https://bioinformaticsreview.com/20240110/vs_analysis-a-python-package-to-perform-post-virtual-screening-analysis/)
 
-*[https://bioinformaticsreview.com/20240831/how-to-fix-broken-vina-docked-output-in-ds-visualizer-a-step-by-step-guide/]
+* [https://bioinformaticsreview.com/20240831/how-to-fix-broken-vina-docked-output-in-ds-visualizer-a-step-by-step-guide/]
 (https://bioinformaticsreview.com/20240831/how-to-fix-broken-vina-docked-output-in-ds-visualizer-a-step-by-step-guide/)
 
 ***
