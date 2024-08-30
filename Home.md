@@ -11,6 +11,7 @@ This package allows you to:
 * calculate the distances of these hydrogen bonds, and
 * list the names of amino acid residues that are present near the ligand within a specified distance (default distance is 3.2 Angstroms).
 * identify whether a ligand is binding within a binding pocket or around a reference ligand in the protein or elsewhere. 
+* split vina poses into individual pdb files to be later visualized in other software such as DS Visualizer.
 
 
 <i>vs_analysis.py</i> script provides top poses amongst the screened compounds with the lowest binding affinity.
@@ -23,13 +24,15 @@ You can run it on Linux as well as on Windows using the command given below. Don
 
 <i>vs_interaction_analysis.py</i> script helps in the post-virtual screening analysis, including calculating the number of polar hydrogen bonds and their distances. It also lists the amino acid residues within the ligand affinity based on a specified distance (default is 3.2 Angstroms).
 
-<i>DockingAnalyzer.py</i> script allows you to to process a large number of docking output files, calculating the center of mass (COM) for each ligand pose and comparing it to the COM of a reference ligand to determine proximity. Ligands that are near the reference ligand's COM are flagged.
+<i>DockingAnalyzer.py</i> script allows you to process a large number of docking output files, calculating the center of mass (COM) for each ligand pose and comparing it to the COM of a reference ligand to determine proximity. Ligands that are near the reference ligand's COM are flagged.
 
 The DockingAnalyzer directory contains two datasets:
 * large-dataset which contains more than 100 vina output files.
 * small-dataset which contains 4 vina output files.
 
 Both the sub-directories contain the output files as well including the receptor file.
+
+<i>split_vina_poses.py</i> script splits Vina output poses into separate PDB files as output. It requires Vina output .pdbqt files as input and generates split poses in an output folder. This output folder is named after the parent folder containing all the docking files. For each docking file, the script creates a corresponding subfolder within the parent folder to store the split poses.
 
 ***
 
@@ -43,6 +46,9 @@ For more information on this script, please visit the following links:
 * [https://bioinformaticsreview.com/20240110/vs_analysis-a-python-package-to-perform-post-virtual-screening-analysis/](https://bioinformaticsreview.com/20240110/vs_analysis-a-python-package-to-perform-post-virtual-screening-analysis/)
 
 * [https://bioinformaticsreview.com/20240110/vs_analysis-a-python-package-to-perform-post-virtual-screening-analysis/](https://bioinformaticsreview.com/20240110/vs_analysis-a-python-package-to-perform-post-virtual-screening-analysis/)
+
+*[https://bioinformaticsreview.com/20240831/how-to-fix-broken-vina-docked-output-in-ds-visualizer-a-step-by-step-guide/]
+(https://bioinformaticsreview.com/20240831/how-to-fix-broken-vina-docked-output-in-ds-visualizer-a-step-by-step-guide/)
 
 ***
 
